@@ -6,7 +6,7 @@ import 'package:material_ui/material_ui.dart';
 void main() {
   runApp(
     DevicePreview(
-      enabled: true,
+      enabled:true,
       builder: (context) => const MainApp(),
     ),
   );
