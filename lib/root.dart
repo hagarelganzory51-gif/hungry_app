@@ -32,14 +32,16 @@ class _RootState extends State<Root> {
     return Scaffold(
       body:PageView(
         controller:controller ,
+         physics:  NeverScrollableScrollPhysics(),
         children: screens,
+       
       ),
       bottomNavigationBar: BottomNavigationBar(
         elevation: 0,
          backgroundColor: AppColors.primary,
         type: BottomNavigationBarType.fixed,
         selectedItemColor: AppColors.lightGrey,
-        unselectedItemColor:AppColors.grey ,
+        unselectedItemColor:Colors.grey.shade500,
         
         items: const [
           BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),

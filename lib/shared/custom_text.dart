@@ -3,13 +3,13 @@ import 'package:material_ui/material_ui.dart';
 class CustomText extends StatelessWidget {
   const CustomText({super.key,
    required this.text,
-    required this.fontSize,
-     required this.fontWeight,
-      required this.color});
+     this.fontSize,
+    this.fontWeight,
+      this.color});
   final String text;
-  final double fontSize;
-  final FontWeight fontWeight;
-  final Color color; 
+  final double ? fontSize;
+  final FontWeight ?fontWeight;
+  final Color? color; 
 
   @override
   Widget build(BuildContext context) {
