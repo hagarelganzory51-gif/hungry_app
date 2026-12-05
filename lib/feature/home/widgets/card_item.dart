@@ -45,6 +45,8 @@ final String image , text, dec , rate;
                             fontSize: 18,
                             text: ' $rate',
                           ),
+                          Spacer(),
+                          Icon(Icons.favorite, color: AppColors.primary,),
                         ],
                       ),
                     ),
